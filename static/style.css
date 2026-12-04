@@ -1,0 +1,135 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.game-container {
+    width: 100%;
+    max-width: 500px;
+    text-align: center;
+    color: white;
+}
+
+h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.subtitle {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    line-height: 1.5;
+}
+
+.game-card {
+    background: white;
+    color: #1e293b;
+    padding: 35px 25px;
+    border-radius: 20px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.number-icon {
+    width: 75px;
+    height: 75px;
+    background: #e0e7ff;
+    color: #4f46e5;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 40px;
+    font-weight: bold;
+    margin: 0 auto 20px;
+}
+
+.game-card h2 {
+    margin-bottom: 15px;
+}
+
+.message {
+    background: #eef2ff;
+    color: #4338ca;
+    padding: 14px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 2px solid #cbd5e1;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #4f46e5;
+}
+
+button, .restart-btn {
+    display: block;
+    width: 100%;
+    padding: 14px;
+    background: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:hover, .restart-btn:hover {
+    background: #3730a3;
+}
+
+button:disabled {
+    background: #94a3b8;
+    cursor: not-allowed;
+}
+
+.attempts {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+.restart-btn {
+    margin-top: 15px;
+    background: #059669;
+}
+
+.restart-btn:hover {
+    background: #047857;
+}
+
+.footer {
+    margin-top: 25px;
+    color: #cbd5e1;
+    font-size: 14px;
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 25px;
+    }
+
+    .game-card {
+        padding: 25px 18px;
+    }
+}
