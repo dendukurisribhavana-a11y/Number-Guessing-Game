@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="game-container">
+
+        <h1>Number Guessing Game</h1>
+
+        <p class="subtitle">
+            Guess the secret number between 1 and 100!
+        </p>
+
+        <div class="game-card">
+
+            <div class="number-icon">?</div>
+
+            <h2>Can You Guess It?</h2>
+
+            <p class="message">{{ message }}</p>
+
+            <form method="POST">
+                <input
+                    type="number"
+                    name="guess"
+                    min="1"
+                    max="100"
+                    placeholder="Enter your guess"
+                    required
+                    {% if won %}disabled{% endif %}
+                >
+
+                <button type="submit" {% if won %}disabled{% endif %}>
+                    Check Guess
+                </button>
+            </form>
+
+            <p class="attempts">
+                Attempts: {{ attempts }}
+            </p>
+
+            {% if won %}
+                <a href="{{ url_for('restart') }}" class="restart-btn">
+                    Play Again
+                </a>
+            {% endif %}
+
+        </div>
+
+        <p class="footer">Have Fun & Keep Guessing!</p>
+
+    </div>
+
+</body>
+</html>
